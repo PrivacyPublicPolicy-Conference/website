@@ -2,7 +2,7 @@
 title: "Conference Committees"
 ---
 
-If you are interested in volunteering either on a committee or to help review submissions for a future PPPC, please reach out to privacy.and.public.policy[at]gmail.com.
+If you are interested in volunteering either on a committee or to help review submissions for a future PPPC, please reach out to privacy.and.public.policy\[at\]gmail.com.
 
 ## **Planning Committee Chair**
 
@@ -49,5 +49,5 @@ Luca Sartore, National Institute of Statistical Sciences (NISS)
 We thank the following individuals for volunteering their time and expertise to review submitted abstracts: Srivatsa Balasubramanyam, Ella Blue, Claire Bowen, Gabriel Diaz Ramos, Caleb Floyd, Monika Hu, Saki Kinney, Amy O'Hara, Amin Rahimian, Jennifer Rhorer, Nathaniel Robinson, Edwin Salguero, Luca Sartore, Terrance Savitsky, Jeremy Seeman, Joshua Snoke, Lacey Strahm, Stephanie Strauss, and Matt Williams.
 
 ## **Poster Judges and Session Chairs**
-We also want to thank the following individuals for helping choose winners for the poster contest and helping to make the sessions run as smoothly as possible: Srivatsa Balasubramanyan, Tony Caruso, Michael Hawes, Don Jang, Saki Kinney, Benjamin Raymond, Minsun Riddles, and Joshua Snoke.
-<!-- We are actively looking for reviewers of abstract submissions. If you have any interest in helping please reach out to Elan Segarra at privacy.and.public.policy[at]gmail.com for more information. -->
+
+We also want to thank the following individuals for helping choose winners for the poster contest and helping to make the sessions run as smoothly as possible: Srivatsa Balasubramanyan, Tony Caruso, Michael Hawes, Don Jang, Saki Kinney, Benjamin Raymond, Minsun Riddles, and Joshua Snoke. <!-- We are actively looking for reviewers of abstract submissions. If you have any interest in helping please reach out to Elan Segarra at privacy.and.public.policy[at]gmail.com for more information. -->

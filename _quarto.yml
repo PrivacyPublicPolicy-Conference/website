@@ -18,6 +18,8 @@ website:
         menu:
           - text: 2024 PPPC
             href: prev_yrs/2024_index.qmd
+          - text: 2026 PPPC
+            href: prev_yrs\2026_index.qmd
       
 
 format:
